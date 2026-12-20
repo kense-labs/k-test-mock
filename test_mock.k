@@ -1,7 +1,7 @@
 namespace test_mock;
 
 import std;
-import .internal.core;
+import .internal.test_mock_core;
 
 struct MockCheck {
     ok:        bool = false,
@@ -26,6 +26,6 @@ fn expect_call(min_calls: i64, max_calls: i64, actual: i64) -> MockCheck {
         let d = if actual < min_calls { actual - min_calls } else { actual - max_calls };
         return MockCheck { ok: false, rc: 2, satisfied: false, delta: d };
     }
-    let _ = core::in_bounds(actual, min_calls, max_calls);
+    let _ = test_mock_core::in_bounds(actual, min_calls, max_calls);
     return MockCheck { ok: true, rc: 0, satisfied: true, delta: 0 };
 }
