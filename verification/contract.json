@@ -1,0 +1,8 @@
+{
+  "scope": "测试调用替身与期望校验器，注册方法期望调用次数区间 [min_calls, max_calls] 并核对实际调用是否满足契约。",
+  "domain": "期望下界、上界与实际调用次数共 48 组替身断言校验。",
+  "mutant": [
+    "    let satisfied = actual >= min_calls && actual <= max_calls;",
+    "    let satisfied = actual >= min_calls;"
+  ]
+}
