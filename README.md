@@ -1,6 +1,6 @@
 # k-test-mock
 
-K0847 · 调用替身 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0847 · 调用替身 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 测试调用替身与期望校验器，注册方法期望调用次数区间 [min_calls, max_calls] 并核对实际调用是否满足契约。
 
@@ -11,7 +11,7 @@ K0847 · 调用替身 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import test_mock;`：
 
 ```sh
-k add kense-labs/k-test-mock --version "^0.1.0"
+k add kense-labs/k-test-mock --version "^0.1.1"
 k lock
 k audit
 ```
