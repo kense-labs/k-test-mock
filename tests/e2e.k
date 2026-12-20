@@ -11,5 +11,6 @@ fn main() {
 
     let bad = test_mock::expect_call(3, 1, 2);
     assert(!bad.ok && bad.rc == 1);
+    assert(test_mock::mock_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
