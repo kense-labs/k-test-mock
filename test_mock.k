@@ -10,14 +10,14 @@ struct MockCheck {
     delta:     i64  = 0,
 }
 
-fn mock_diagnostic(rc: i64) -> const u8[:] {
+inline fn mock_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_call_expectation"; }
     if rc == 2 { return "call_count_mismatch"; }
     return "unknown_error";
 }
 
-fn expect_call(min_calls: i64, max_calls: i64, actual: i64) -> MockCheck {
+inline fn expect_call(min_calls: i64, max_calls: i64, actual: i64) -> MockCheck {
     if min_calls < 0 || max_calls < min_calls || actual < 0 {
         return MockCheck { ok: false, rc: 1, .. };
     }
